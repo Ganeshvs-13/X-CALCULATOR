@@ -12,6 +12,3 @@ simple interest
 
 
 
-
-
-

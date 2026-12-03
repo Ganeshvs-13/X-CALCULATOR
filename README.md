@@ -4,13 +4,6 @@ simple interest
 
 
 
-
-
-
-
-
-
-
   
 
 

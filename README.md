@@ -8,6 +8,4 @@ simple interest
 
 
 
-
-
  
